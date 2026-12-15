@@ -1,0 +1,23 @@
+@echo off
+setlocal enabledelayedexpansion
+
+REM 初始化父文件夹变量
+set "parent_folder="
+
+REM 读取txt文件中的每一行
+for /f "delims=" %%i in (folders2.txt) do (
+    REM 检查文件夹名称中是否包含数字
+    echo %%i | findstr /r "[0-9]" > nul
+    if !errorlevel! equ 0 (
+        REM 如果包含数字，则更新父文件夹变量并创建父文件夹
+        set "parent_folder=%%i"
+        mkdir "%%i"
+    ) else (
+        REM 如果不包含数字，则创建子文件夹
+        if defined parent_folder (
+            mkdir "!parent_folder!\%%i"
+        ) else (
+            echo 警告: 在找到第一个数字行之前出现了非数字行，跳过 "%%i"
+        )
+    )
+)

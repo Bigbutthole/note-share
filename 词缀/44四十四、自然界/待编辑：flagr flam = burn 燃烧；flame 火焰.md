@@ -1,0 +1,1 @@
+- 关联：[[待编辑：caust caut = burn 烧，灼烧|caust(烧)]] — "烧"家族

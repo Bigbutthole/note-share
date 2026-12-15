@@ -1,0 +1,11 @@
+views:
+  - type: table
+    name: 表格
+    filters:
+      and:
+        - file.tags.contains("不熟悉")
+    order:
+      - file.tags
+      - file.basename
+      - file.path
+    cardSize: 50

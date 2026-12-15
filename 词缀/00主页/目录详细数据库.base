@@ -1,0 +1,20 @@
+filters:
+  and:
+    - file.path.containsAll("学习/英语/词缀/")
+    - file.ext == "md"
+    - file.folder != "学习/英语/词缀/00主页"
+views:
+  - type: table
+    name: 表格
+    order:
+      - file.folder
+      - file.name
+      - file.links
+    sort:
+      - property: file.path
+        direction: ASC
+    cardSize: 610
+    columnSize:
+      file.folder: 378
+      file.name: 436
+    rowHeight: medium

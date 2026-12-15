@@ -1,0 +1,18 @@
+filters:
+  and:
+    - file.path.startsWith("学习/英语/词缀")
+    - file.ext == "md"
+    - file.folder != "学习/英语/词缀/00主页"
+views:
+  - type: cards
+    name: 表格
+    order:
+      - file.name
+    sort:
+      - property: file.basename
+        direction: ASC
+    cardSize: 580
+    imageFit: ""
+    imageAspectRatio: 1
+    columnSize:
+      file.name: 708
