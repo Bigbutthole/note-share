@@ -1,5 +1,6 @@
 [[待编辑：tri = rub 擦|tri还有擦的意思]]
 /traɪ/ 三，三倍
+**ter 也是三**（拉丁 ter 三 / tertius 第三）：tertiary 第三的、ternary 三元的
 
 ---
 # triangle

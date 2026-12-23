@@ -970,12 +970,20 @@ v.经过，穿过，通过
 n.过度，转变
 - 从A到B走过的这部分就是过渡，转变
 ## transient #不熟悉
-adj.短暂的，路过的，暂住的，临时的
+/ˈtræn.zi.ənt/
+adj.短暂的，转瞬即逝的；路过的，暂住的，临时的
 n.流动人员，过往旅客，候鸟
-<font color="#00b0f0">促记:来自transit→中转，穿过→穿过的一段路↑</font>
-- transit+ent(n.人)→过往旅客，候鸟↑
+<font color="#00b0f0">促记：来自 transit→中转，穿过→穿过的一段路→短暂的↑</font>
+<font color="#00b0f0">促记：trans(穿过)+i(走，拉丁 ire)+ent(adj./人)→穿过这里的人→流动人员、过往旅客（n.）↑</font>
+- 词义分类：<font color="#00b0f0">核心含义：穿过的（不长久）</font>
+    - 短暂的，转瞬即逝的 → 一段穿过的时间（transient success 短暂的胜利）
+    - 路过的，暂住的，临时的 → 穿过这里（transient visitors 过客）
+    - 流动人员，过往旅客 → 穿过的人（n.）
+    - 候鸟 → 迁徙途中经过的鸟
 - transient laborers 临时工
 - transient population 流动人口；暂住人口
+- 区分 transient(短暂的/流动的，强调经过不长久) temporary(临时的，通用) transitory(短暂的，书面)
+- 关联：transit(中转、穿过)、transition(过渡)、transitory(短暂的)、transitive(及物的)
 
 ## transmit
 v.传达，传输，播送
@@ -1657,37 +1665,60 @@ v.使娱乐，欢乐，招待
 ---
 # [[待编辑：cast 扔、投|cast-扔，投]]
 ## cast
-v.扔，投，掷，抛，投射(光与影子，情绪)，向...投以(视线，笑容)，扮演
-1. 扔，投，掷，抛
-	The treasure had been cast into the river.珍宝被扔进了河里。
-2. 投射(光与影子，情绪)
-	The tree cast a long shadow on the ground.树在地上投射出一道长影。
-3. 向...投以(视线，笑容)
-- cast doubt on sth 怀疑...
-- cast your vote for sb 为某人而投出你的票
-- cast A as B 让A扮演B角色
+/kɑːst/（英）/kæst/（美）
+v.扔，投，掷，抛；投射（光与影子、情绪）；向…投以（视线、笑容）；扮演（角色）；铸造；投票
+n.演员阵容；投掷；铸件；石膏（cast）
+<font color="#00b0f0">促记：核心是"投"——把东西"投"出去→投射（光/影子）、投以（视线/笑容）↑</font>
+- 词义分类：<font color="#00b0f0">核心含义：投（把东西扔出去）</font>
+    - 扔，投，掷，抛 → 本义，把东西投出去
+    - 投射（光与影子、情绪）→ 把光/影子"投"出去
+    - 向…投以（视线、笑容）→ 把目光/笑容"投"向别人
+    - 铸造 → 把熔化的金属"投"进模子
+    - 扮演（角色）→ 把角色"投"给演员
+    - 演员阵容 → 被"投/分配"到一起的演员
+    - 投票 → 把票"投"进票箱
+- The treasure had been cast into the river. 珍宝被扔进了河里。
+- The tree cast a long shadow on the ground. 树在地上投射出一道长影。
+- cast doubt on sth 怀疑…
+- cast your vote for sb 为某人投票
+- cast A as B 让 A 扮演 B
+- cast a shadow 投下阴影
+- 区分 cast（投/铸造/扮演）throw（扔，通用）toss（轻抛）
+**syn: throw, toss**
+### castable
+/ˈkɑː.stə.bəl/
+adj.可铸的，可铸造的
+<font color="#00b0f0">促记：cast(铸造)+able(可…的)→可铸造的↑</font>
+- castable alloy 可铸合金
 
 ## recast
+/ˌriːˈkɑːst/
 v.重铸，重新做，反复熔铸
 <font color="#00b0f0">促记：re(向后，往回)+cast(投，扔)→扔回去，回炉重铸↑</font>
 
 ## castle
+/ˈkɑː.səl/
 n.城堡，堡垒
 <font color="#00b0f0">促记：cast(投，扔)+le→只能用投石车才能攻破的堡垒</font>
 
 ## broadcast
+/ˈbrɔːd.kɑːst/
 n./v.广播，散步，播撒，播送
 <font color="#00b0f0">促记：broad(广泛的)+cast(投，扔)→广泛的投递信息、东西→广播，播撒，播送</font>
 
 ## telecast
+/ˈtel.ɪ.kɑːst/
 n.电视广播
 v.通过电视进行广播
 <font color="#00b0f0">促记：tele(远，遥远)+cast(投，扔)→遥远的将信息画面扔、投出去→通过电视进行广播，电视广播</font>
 
 ## newscast
+/ˈnjuːz.kɑːst/
 n.新闻广播
+<font color="#00b0f0">促记：news(新闻)+cast(投，播)→投播新闻→新闻广播↑</font>
 
 ## outcast
+/ˈaʊt.kɑːst/
 n.流浪的人，被驱逐的人
 adj.无家可归的，被驱逐的
 <font color="#00b0f0">促记：out(向外)+cast(投，扔)→向外扔出去→被驱逐的人，流浪的人</font>
@@ -2953,6 +2984,39 @@ v.使光滑
 n.袖子，袖套，套筒，套管
 <font color="#00b0f0">促记:指胳膊滑进去的套子↑</font>
 
+## slop
+n.泥浆，泔水，剩饭菜
+<font color="#00b0f0">促记：来自辅音丛 sl-,黏滑的，淤泥的，泥浆的→指具有滑动特性的低质的流质或半流质物质（液体物质流出来、溢出来、滑出来的东西）→用于指泔水，剩饭菜↑</font>
+- 区分slope（+个e指的是滑出去）
+
+---
+# slope
+n.斜坡，陡坡，山坡，坡地
+<font color="#00b0f0">促记：由slip变过来的→slope→斜坡容易脚滑↑</font>
+- steep slope 陡峭的斜坡
+
+# [[待编辑：clim clin = 倾、斜|incline]]
+v.倾向于，倾斜于，赞同，点头
+n.斜坡，倾斜
+<font color="#00b0f0">促记：in(里面，内心)+clin(倾斜)+e→内心倾斜于某事→倾斜，倾向于</font>
+- I incline to the view.我倾向于这个观点。
+- His obvious sincerity inclined me to trust him.他明显的真诚让我倾向于去信任他。
+## inclination
+n.倾向，爱好，斜坡
+
+# ramp
+/ræmp/
+n.斜坡，坡道；（高速公路的）匝道
+v.猛增，加剧（ramp up）
+<font color="#00b0f0">促记：词源同 ring，curve→原用于形容动物蹲立在后脚跟上蓄势待发奔跑的姿势，引申诸相关词义↑</font>
+<font color="#00b0f0">促记：ramp 的本体是"蜷起来的野兽"——蹲伏（斜坡的爬）、蓄力（ramp up 猛增）、扑出（rampant 猖獗、rampage 横冲）。"爬"只是它的一个侧面，"蓄势待发"才是它的灵魂。</font>
+- 词义分类：<font color="#00b0f0">核心含义：蹲伏蓄势，蜷起身体准备冲</font>
+    - 斜坡，坡道 → 爬升的道；爬坡时身体前倾蜷起
+    - 匝道 → 高速公路上下口
+    - v.猛增 → 蓄势之后猛地一冲 → 猛增（ramp up production 提高产量）
+- a ramp 斜坡
+- ramp up 猛增，提高
+
 ---
 # lube
 /luːb/
@@ -3254,12 +3318,55 @@ v.宣称，断言，声称
 ## allegation
 n.主张，断言，辩解
 
-# [[待编辑：lect leg lig 说，讲，言，诵读|allegiance]] #不熟悉
-/ə'liːdʒ(ə)ns/
-n.忠诚，拥护，效忠于
-<font color="#00b0f0">促记:来自allege→allegiance→反复声称效忠↑</font>
-- allegiance to sb./sth 对···的忠诚
+# [[待编辑：lig = 捆，绑|allegiance]] #不熟悉
+/əˈliː.dʒəns/
+n.忠诚，拥护，效忠
+<font color="#00b0f0">促记：al(加强)+lig(绑，拉丁 ligare)+eance→"把自己绑在某人/国家上"→效忠、忠诚↑</font>
+<font color="#00b0f0">促记（注意）：allegiance 与 allege(宣称) 形近不同源——allegiance←ligare(绑)↑</font>
+- 词义分类：<font color="#00b0f0">核心含义：绑在一起</font>
+    - 忠诚，拥护 → 心"绑"在某人身上
+    - 效忠 → 把自己"绑"给国家/君主
+- He pledged allegiance to the flag. 他向国旗宣誓效忠。
+- allegiance to sb./sth 对…的忠诚
+- 区分 allegiance(忠诚，正式) loyalty(忠诚，通用)
 **syn: loyalty**
+
+# [[待编辑：lig = 捆，绑|oblige]] #不熟悉
+/ə'blaɪdʒ/
+v.强迫，强制，迫使，责成，帮忙，照办
+<font color="#00b0f0">促记：ob(对面)+lig(捆绑)+e→用责任或承诺绑定某人→责成，迫使</font>
+- The law obliges companies to pay taxes. 法律迫使企业纳税。
+- I would be happy to oblige if you need any help. 如果你需要帮助，我很乐意效劳。
+## obligation
+/ɒblɪ'geɪʃ(ə)n/
+n.责任(被绑定的责任)，义务，职业，债务，承诺
+
+# [[待编辑：lig = 捆，绑|ligament]]
+n.韧带，系带，纽带
+<font color="#00b0f0">促记：lig(捆绑)↑</font>
+
+# liable #不熟悉
+/ˈlaɪ.ə.bəl/
+adj.有法律责任的，有义务的；易于…的，有…倾向的
+<font color="#00b0f0">促记：li(lig=绑)+able(能…的)→"能被绑住的"→有主观意识把自己与责任绑在一起→负有责任的；绑得住→易于…↑</font>
+- 词义分类：<font color="#00b0f0">核心含义：被绑住（有义务）</font>
+    - 有法律责任的，有义务的 → 被"绑"着负责，有主观意识把自己与责任绑在一起（liable for the debt）
+    - 易于…的，有…倾向的 → 容易"绑上"（liable to catch cold）
+- Drivers are liable for any damage. 司机对任何损坏负责。
+- be liable for 对…负责
+- be liable to 易于…；有…倾向
+- 区分 liable(有责任的) likely(可能的)
+## liability
+/ˌlaɪ.əˈbɪl.ə.ti/
+n.责任，义务；债务，负债；（不利的）条件，隐患
+<font color="#00b0f0">促记：liable(有责任的)+ity(名词)→责任；引申：负债↑</font>
+- 词义分类：<font color="#00b0f0">核心含义：责任</font>
+    - 责任，义务 → 法律上的责任
+    - 债务，负债 → liabilities 负债
+    - （不利的）条件，隐患 → 绑在身上的"累赘"
+- limited liability 有限责任
+- liabilities 负债
+- 区分 liability(法律/财务的责任) responsibility(责任，通用)
 
 ---
 # [[待编辑：lect lig leg = collect收集，select选择|delegate]] #不熟悉
@@ -3597,6 +3704,17 @@ v.娱乐，消遣，再创造
 <font color="#00b0f0">促记：re(再次)+creat(创造)→主要是指工作劳累后，通过娱乐、休息的方式使身心得到恢复，重建饱满精神状态↑</font>
 ## recreation
 n.娱乐，消遣
+
+# [[待编辑：cept ceiv cup capt cap cip 拿、抓|recuperate]]
+/rɪˈkuː.pə.reɪt/
+v.恢复（健康、体力），康复；挽回
+<font color="#00b0f0">促记：re(重新)+cup(抓住，得到)+erate(动词)→"重新抓回（健康）"→恢复、康复↑</font>
+- 词义分类：<font color="#00b0f0">核心含义：重新抓回</font>
+    - 恢复，康复 → 病后康复（recuperate from illness）
+    - 挽回 → 挽回损失
+- recuperate from illness 病后康复
+- 区分 recuperate(康复，正式) recover(恢复，通用)
+- 关联：cap/cept/ceive/cup(拿，抓) — 同源
 
 ---
 # [[待编辑：und = 水流；wave 波浪|redundant]]
@@ -4234,6 +4352,8 @@ adj.固体的，可靠的，结实的
 ## consolidate
 v.巩固，使固定，联合
 <font color="#00b0f0">促记：con(共同)+solid(单独，完整)+ate(v.)→把所有资源进行整合，巩固、固定为一个整体↑</font>
+## solidify
+v.凝固，固化，变硬；团结
 
 # [[待编辑：sol = single 单独；entire 完整，一致；solid 坚固|solitary]]
 adj.孤独的，独居的
@@ -4473,6 +4593,124 @@ n.正弦曲线
 ## cosine
 n.余弦（补足正弦）
 <font color="#00b0f0">促记：complementary sine → cosine → 补足正弦</font>
+
+# trough
+/trɒf/
+n.槽，水槽，饲料槽；（经济）低谷；（气象）低压槽
+<font color="#00b0f0">促记：古英语 trog(木槽)←PIE +*teru-(树，木材)→木头挖的槽→槽；**槽 = 低下去的地方 → 低谷**↑</font>
+<font color="#00b0f0">促记：低谷 → 经济低谷、波谷——和 crest(波峰)/peak(高峰)相对↑</font>
+- 词义分类：<font color="#00b0f0">核心含义：凹下去的槽</font>
+    - 槽，水槽，饲料槽 → 木头/石头挖的凹槽
+    - 低谷 → 像槽一样凹下去的最低点（经济 trough 低谷；trough of a wave 波谷）
+    - 低压槽 → 气象
+- trough of the wave 波谷
+- 区分 trough(槽/低谷) tough(坚韧的) rough(粗糙的) — 形近
+- 词源：同源 tree(树)、tray(托盘) — 木头的
+
+# crest
+/krest/
+n.山顶，浪峰，波峰；（鸟的）冠，冠毛
+v.到达山顶，达到顶峰
+<font color="#00b0f0">促记：PIE `*sker-`(转，弯)→拉丁 crista(冠，卷起的毛)→头上的冠→山顶、浪峰↑</font>
+- 词义分类：<font color="#00b0f0">核心含义：冠（顶上翘起的一撮）</font>
+    - 鸟冠，冠毛 → 鸟头上卷起的毛（crista）
+    - 山顶，峰顶 → 像"冠"一样在顶上
+    - 浪峰，波峰 → 浪的"冠"
+- We finally reached the crest of the hill. 我们终于到达了山顶。
+- reach the crest of a hill 到达山顶
+- on the crest of a wave 在浪尖上；在鼎盛期
+- 区分 crest(山顶/浪峰/鸟冠) peak(山峰/巅峰) climax(高潮)
+**syn: peak, summit**
+
+# crisp
+/krɪsp/
+adj.脆的，酥脆的，易碎的
+v.使卷曲，使发脆
+n.油炸物，薯片（英）
+<font color="#00b0f0">促记：PIE `*sker-`(转，弯)→crisp(卷曲)——虾片油炸一瞬间又卷又脆↑</font>
+- 词义分类：<font color="#00b0f0">核心含义：卷曲（→干脆）</font>
+    - 脆的，酥脆的 → 又干又卷→脆
+    - v.使卷曲 → 原义"卷曲"
+    - n.油炸物，薯片 → 脆的食物
+- The apple is crisp and juicy. 这个苹果又脆又多汁。
+- a crisp apple 脆苹果
+- 区分 crisp(脆的) crunchy(嘎吱脆的)
+**syn: crunchy, brittle**
+
+# [[待编辑：curv 弯曲|curve]]
+/kɜːv/
+n.曲线，弧线，弯道
+v.（使）弯曲
+adj.弯曲的，曲线的
+<font color="#00b0f0">促记：PIE `*sker-`(转，弯)→拉丁 curvus(弯曲)→curve(弯曲)↑</font>
+- 词义分类：<font color="#00b0f0">核心含义：弯曲</font>
+    - 曲线，弧线 → 弯的线
+    - 弯道 → 道路的弯
+    - v.使弯曲 → 弄弯
+- The road curves to the left. 这条路向左弯。
+- learning curve 学习曲线
+- curve build 曲线建造
+- 区分 curve(曲线/弯曲) bend(弯，通用) curl(卷曲)
+## curvature
+/ˈkɜː.və.tʃər/
+n.弯曲，曲率，弯曲度
+<font color="#00b0f0">促记：curv(弯曲)+ature(名词)→弯曲的程度→曲率↑</font>
+- Curvature engine 曲率引擎(三体光速飞船采用技术，让时空扭曲然后将飞船“弹射”出去)
+
+# curl #不熟悉
+/kɜːl/
+v.使卷曲，蜷缩，缠绕
+n.卷发，卷曲，卷状物
+<font color="#00b0f0">促记：PIE `*sker-`(转，弯)→curl(卷曲)↑</font>
+- 词义分类：<font color="#00b0f0">核心含义：卷曲</font>
+    - 使卷曲，蜷缩 → 身体卷成一团
+    - 缠绕 → 卷上去
+    - 卷发，卷曲 → 卷曲的东西
+- She curled her hair. 她把头发卷了。
+- curl up 蜷缩（curl up on the sofa 蜷在沙发上）
+- 区分 curl(卷曲) coil(盘绕)
+## curly
+/ˈkɜː.li/
+adj.卷曲的，蜷缩的
+<font color="#00b0f0">促记：curl(卷曲)+y(adj.)→卷曲的↑</font>
+
+# crinkle
+/ˈkrɪŋ.kəl/
+v.起皱，卷曲
+n.皱纹，波纹
+<font color="#00b0f0">促记：PIE `*sker-`(转，弯)→crinkle(卷曲)→把纸一捏就起皱↑</font>
+- 词义分类：<font color="#00b0f0">核心含义：卷曲（起皱）</font>
+    - 起皱 → 卷起来→皱
+    - 皱纹，波纹 → 皱起的纹路
+- The paper crinkled in his hand. 他手里的纸沙沙起皱。
+- 区分 crinkle(起皱) wrinkle(皱纹) — crinkle 多指"起皱/发出脆响"
+
+# shrink
+v.(使)收缩、缩小、缩水、退缩、变小
+n.精神病专家
+<font color="#00b0f0">促记：s(强调，集中，缩)+crink(来自crinkle，起皱，卷曲)↑</font>
+- The tumour had shrunk to the size of a pea. 肿瘤已缩小到豌豆大小。
+- shrink-shrank-shrunk
+
+# wrench #不熟悉
+n.扳手，扭伤，歪曲，猛扭
+v.扭伤，猛扭，曲解，折磨
+- throw a wrench in the works 搅局
+- wrench up 扭曲
+- wrench off 拧下
+
+# wrest
+v.用力拧，歪曲
+<font color="#00b0f0">促记：来自wrench</font>
+<font color="#00b0f0">同twist记忆方法</font>
+
+# wrinkle #不熟悉
+n.皱纹，皱褶
+v.起皱，长皱纹
+<font color="#00b0f0">促记:来自wrench→wrinkle→猛扭，扭出皱纹↑</font>
+<font color="#00b0f0">同crinkle记忆方法</font>
+- She's beginning to get wrinkles around her eyes. 她的眼角开始有皱纹了。
+- wrinkle remover 去皱霜
 
 ---
 # [[待编辑：trem trep 颤抖，发抖|trem-颤抖，发抖]]
@@ -6059,34 +6297,6 @@ adj.笨重的，累赘的，难处理的(指需要耗费大量时间和精力)
 # cucumber
 n.黄瓜
 <font color="#00b0f0">促记：黄瓜笑传之CuCumBer</font>
-
----
-# slope
-n.斜坡，陡坡，山坡，坡地
-<font color="#00b0f0">促记：由slip变过来的→slope→斜坡容易脚滑↑</font>
-- steep slope 陡峭的斜坡
-
-# [[待编辑：clim clin = 倾、斜|incline]]
-v.倾向于，倾斜于，赞同，点头
-n.斜坡，倾斜
-<font color="#00b0f0">促记：in(里面，内心)+clin(倾斜)+e→内心倾斜于某事→倾斜，倾向于</font>
-- I incline to the view.我倾向于这个观点。
-- His obvious sincerity inclined me to trust him.他明显的真诚让我倾向于去信任他。
-## inclination
-n.倾向，爱好，斜坡
-
-# ramp
-/ræmp/
-n.斜坡，坡道；（高速公路的）匝道
-v.猛增，加剧（ramp up）
-<font color="#00b0f0">促记：词源同 ring，curve→原用于形容动物蹲立在后脚跟上蓄势待发奔跑的姿势，引申诸相关词义↑</font>
-<font color="#00b0f0">促记：ramp 的本体是"蜷起来的野兽"——蹲伏（斜坡的爬）、蓄力（ramp up 猛增）、扑出（rampant 猖獗、rampage 横冲）。"爬"只是它的一个侧面，"蓄势待发"才是它的灵魂。</font>
-- 词义分类：<font color="#00b0f0">核心含义：蹲伏蓄势，蜷起身体准备冲</font>
-    - 斜坡，坡道 → 爬升的道；爬坡时身体前倾蜷起
-    - 匝道 → 高速公路上下口
-    - v.猛增 → 蓄势之后猛地一冲 → 猛增（ramp up production 提高产量）
-- a ramp 斜坡
-- ramp up 猛增，提高
 
 ---
 # [[待编辑：quadr quadri quadru 四|square]]

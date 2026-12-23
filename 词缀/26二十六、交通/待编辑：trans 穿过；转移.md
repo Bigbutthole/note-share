@@ -5,12 +5,20 @@ v.经过，穿过，通过
 n.过度，转变
 - 从A到B走过的这部分就是过渡，转变
 ## transient
-adj.短暂的，路过的，暂住的，临时的
+/ˈtræn.zi.ənt/
+adj.短暂的，转瞬即逝的；路过的，暂住的，临时的
 n.流动人员，过往旅客，候鸟
-<font color="#00b0f0">促记:来自transit→中转，穿过→穿过的一段路↑</font>
-- transit+ent(n.人)→过往旅客，候鸟↑
+<font color="#00b0f0">促记：来自 transit→中转，穿过→穿过的一段路→短暂的↑</font>
+<font color="#00b0f0">促记：trans(穿过)+i(走，拉丁 ire)+ent(adj./人)→穿过这里的人→流动人员、过往旅客（n.）↑</font>
+- 词义分类：<font color="#00b0f0">核心含义：穿过的（不长久）</font>
+    - 短暂的，转瞬即逝的 → 一段穿过的时间（transient success 短暂的胜利）
+    - 路过的，暂住的，临时的 → 穿过这里（transient visitors 过客）
+    - 流动人员，过往旅客 → 穿过的人（n.）
+    - 候鸟 → 迁徙途中经过的鸟
 - transient laborers 临时工
 - transient population 流动人口；暂住人口
+- 区分 transient(短暂的/流动的，强调经过不长久) temporary(临时的，通用) transitory(短暂的，书面)
+- 关联：transit(中转、穿过)、transition(过渡)、transitory(短暂的)、transitive(及物的)
 
 # transmit
 v.传达，传输，播送

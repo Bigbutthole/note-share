@@ -23,14 +23,6 @@ adj.宗教的
 - She is deeply religious 她非常虔诚
 
 ---
-# allegiance
-/ə'liːdʒ(ə)ns/
-n.忠诚，拥护，效忠于
-<font color="#00b0f0">促记:来自allege→allegiance→反复声称效忠↑</font>
-- allegiance to sb./sth 对···的忠诚
-**syn: loyalty**
-
----
 # dialect
 n.方言，土话，行话(特有用语)
 <font color="#00b0f0">促记：dia(相互)+lect(说，言，讲)→即人与人之的对话交流，后用来指区域性的语言↑</font>

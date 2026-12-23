@@ -15,6 +15,8 @@ adj.固体的，可靠的，结实的
 ## consolidate
 v.巩固，使固定，联合
 <font color="#00b0f0">促记：con(共同)+solid(单独，完整)+ate(v.)→把所有资源进行整合，巩固、固定为一个整体↑</font>
+## solidify
+v.凝固，固化，变硬；团结
 
 ---
 # solitary

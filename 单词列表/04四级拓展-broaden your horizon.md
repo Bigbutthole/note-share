@@ -1055,18 +1055,6 @@ adj.生的，未加工的，不成熟的，原始的
 - 区分 row
 
 ---
-# [[待编辑：curv 弯曲|curve]]
-/kɝv/
-n.曲线，弧线，弯道
-v.(使)弯曲
-adj.弯曲的，曲线的
-- learning curve 学习曲线
-- curve build 曲线建造
-## curvature
-n.弯曲，曲率，弯曲度
-- Curvature engine 曲率引擎(三体光速飞船采用技术，让时空扭曲然后将飞船“弹射”出去)
-
----
 # [[待编辑：cur curs (cor cour cours coars) = run 跑|cursor]]
 /ˈkɜː.sər/
 n. 光标，游标，指针（计算机）
@@ -1331,6 +1319,17 @@ v.合成，混合，由...构成
 <font color="#00b0f0">同compose记忆方法</font>
 - organic compounds有机化合物
 **syn: synthetic**
+
+# [[待编辑：mix mixt mis = mix 混杂，混合|miscellany]]
+/mɪˈsel.ə.ni/
+n.杂集，杂录；混合物
+<font color="#00b0f0">促记：拉丁 miscere(混合，同源 mix)+ellany→混在一起的东西→杂集、杂录↑</font>
+- 词义分类：<font color="#00b0f0">核心含义：混合（杂）</font>
+    - 杂集，杂录 → 各种东西混编的一本书
+    - 混合物 → 杂七杂八
+- The book is a miscellany of short stories. 这本书是短篇小说杂集。
+- 区分 miscellany(杂集，n.) miscellaneous(杂的，adj.)
+**syn: mixture, medley**
 
 ---
 # threat
